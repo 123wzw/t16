@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+neo4j==5.17.0
+elasticsearch==8.12.1
+jieba==0.42.1
+pydantic==2.6.1
+python-dotenv==1.0.1
+sentence-transformers==2.6.1
+faiss-cpu==1.8.0
+numpy==1.26.4
